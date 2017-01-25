@@ -70,12 +70,12 @@ sudo -u apache git pull
 遇到提示输入yes
 
 
-sudo -u apache git config --global user.email "wanghaoran5555@sohu.com"
-
-sudo -u apache git config --global user.name "metaPHPRobot"
 
 给apache用户设置发送账号密码
+
 .git/config文件
+```
 [user]
         email=wanghaoran5555@sohu.com
         name=metaPHPRobot
+```
