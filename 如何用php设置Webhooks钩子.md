@@ -59,6 +59,10 @@ $a->run();
 # 服务器webhooks设置
 如果是php触发github的操作，执行php的linux用户必须拥有对应的权限，下面以apache服务器为例
 
+对应文件夹权限
+
+chown -R apache metaPHPTest/
+
 sudo -u apache ssh-keygen -t rsa -C "apacheGithub"
 
 给apache生成一个ssh的key，将生成的公钥复制到github网站设置中
