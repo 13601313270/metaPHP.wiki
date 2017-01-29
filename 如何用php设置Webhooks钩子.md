@@ -62,6 +62,8 @@ $a->run();
 对应文件夹权限
 
 chown -R apache metaPHPTest/
+同时也要给这个目录权限
+chown -R apache metaPHPTest/.git
 
 sudo -u apache ssh-keygen -t rsa -C "apacheGithub"
 
